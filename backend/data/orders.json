@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ORD1776190348433",
+    "userId": 1776190325816,
+    "customerName": "sakshi",
+    "items": [
+      {
+        "id": 2,
+        "title": "Smart Watch",
+        "category": "Electronics",
+        "price": 3199,
+        "oldPrice": 4999,
+        "rating": 4.2,
+        "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80",
+        "description": "Fitness smart watch with notifications and sleep tracking.",
+        "qty": 1
+      }
+    ],
+    "shippingAddress": {
+      "address": "zzccj,hzds ze",
+      "city": "cjv, dzg,",
+      "pincode": "v j,ngeuj",
+      "phone": ""
+    },
+    "paymentMethod": "Dummy Gateway",
+    "status": "Placed",
+    "total": 3874,
+    "createdAt": "2026-04-14T18:12:28.433Z"
+  }
+]
